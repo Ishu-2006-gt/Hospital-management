@@ -1,0 +1,8 @@
+{
+  "name": "VetCare Pro - Advanced Veterinary Hospital Management",
+  "description": "A comprehensive real-time management system for veterinary clinics featuring pet/owner management, appointment scheduling, medical records, pharmacy inventory, and hospital operations with AI-assisted diagnostic summaries.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
